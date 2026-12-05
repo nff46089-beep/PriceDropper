@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PriceDropper - Smart Discount Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <div class="logo">%</div>
+            <h1>Price<span>Dropper</span></h1>
+            <p>Smart Discount Calculator</p>
+        </div>
+
+        <div class="calculator">
+
+            <h2>Calculate Your Savings</h2>
+            <p class="subtitle">
+                Enter the product price and discount percentage.
+            </p>
+
+            <form id="discountForm">
+
+                <div class="input-group">
+                    <label for="price">Original Price (₹)</label>
+                    <input
+                        type="number"
+                        id="price"
+                        placeholder="Enter product price"
+                        min="0.01"
+                        step="any"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="discount">Discount Percentage (%)</label>
+                    <input
+                        type="number"
+                        id="discount"
+                        placeholder="Enter discount percentage"
+                        min="0"
+                        max="100"
+                        step="any"
+                        required
+                    >
+                </div>
+
+                <p id="error" class="error"></p>
+
+                <button type="submit" class="calculate-btn">
+                    Calculate Discount →
+                </button>
+
+                <button type="reset" class="clear-btn">
+                    Clear All
+                </button>
+
+            </form>
+
+            <div id="result" class="result">
+
+                <h3>Calculation Result</h3>
+
+                <div class="result-row">
+                    <span>Original Price</span>
+                    <span id="originalPrice">₹0.00</span>
+                </div>
+
+                <div class="result-row">
+                    <span>Discount Amount</span>
+                    <span id="discountAmount" class="saving">₹0.00</span>
+                </div>
+
+                <div class="final-price">
+                    <p>Final Amount</p>
+                    <h2 id="finalPrice">₹0.00</h2>
+                    <span id="message">You saved money!</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <p>© 2026 PriceDropper | Shop Smart, Save More!</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
